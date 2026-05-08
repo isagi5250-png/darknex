@@ -323,7 +323,7 @@ function handleShareLink() {
   sharePanel.classList.remove("hidden");
 
   const shareData = {
-    title: "DARKNEX | Brawl Stars",
+    title: "DARKNEX | Бравл Старс",
     text: "Заходи в DARKNEX и играй в Brawl Stars вместе со мной!",
     url
   };
