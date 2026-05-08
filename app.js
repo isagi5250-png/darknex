@@ -120,7 +120,7 @@ const copyLinkBtn = document.getElementById("copyLinkBtn");
 const giftMessage = document.getElementById("giftMessage");
 const registerForm = document.getElementById("registerForm");
 
-const SHARE_URL = "https://darknex-ball.example.com"; // замените на настоящий адрес после публикации
+const SHARE_URL = "https://isagi5250-png.github.io/darknex/"; // сайт будет доступен по этому адресу после включения GitHub Pages
 const favoriteFighter = document.getElementById("favoriteFighter");
 const formMessage = document.getElementById("formMessage");
 const preloader = document.getElementById("preloader");
@@ -318,7 +318,7 @@ function handleShareLink() {
   const url = getShareUrl();
   shareLinkInput.value = url;
   shareUrlAnchor.href = url;
-  shareUrlAnchor.textContent = "darknex-ball";
+  shareUrlAnchor.textContent = url;
   shareUrlAnchor.title = url;
   sharePanel.classList.remove("hidden");
 
