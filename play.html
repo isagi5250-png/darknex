@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DARKNEX | Brawl Ball</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="page-shell">
+    <header class="hero play-hero">
+      <nav class="topbar">
+        <div class="logo-wrap">
+          <span class="logo-mark" aria-hidden="true">
+            <span class="logo-gear">
+              <span class="logo-gear-letter">D</span>
+            </span>
+          </span>
+          <span class="logo-text">DARKNEX</span>
+        </div>
+        <div class="nav-actions">
+          <a class="nav-btn" href="index.html">Главная</a>
+          <a class="nav-btn" href="index.html#register">Регистрация</a>
+          <a class="nav-btn" href="index.html#admin">Admin</a>
+        </div>
+      </nav>
+
+      <div class="play-hero-copy">
+        <p class="eyebrow">Brawl Ball</p>
+        <h1>Погрузись в аркадный матч</h1>
+        <p class="hero-text">
+          Управляй бойцом, забивай голы и побеждай в быстрых матчах Brawl Ball. Ловкость, сила и отличная реакция — это твой путь к победе.
+        </p>
+      </div>
+    </header>
+
+    <main class="play-layout">
+      <section class="play-panel">
+        <div class="play-scoreboard">
+          <div class="play-score-card">
+            <span>Ты</span>
+            <strong id="playerScore">0</strong>
+          </div>
+          <div class="play-score-card">
+            <span>Бот</span>
+            <strong id="enemyScore">0</strong>
+          </div>
+          <div class="play-score-card">
+            <span>Статус</span>
+            <strong id="gameStatus">Старт</strong>
+          </div>
+        </div>
+
+        <div class="play-canvas-wrap">
+          <canvas id="brawlBallCanvas" width="960" height="540"></canvas>
+        </div>
+
+        <div class="play-actions">
+          <button class="secondary-btn" id="restartGameBtn" type="button">Перезапустить матч</button>
+          <a class="primary-btn" href="index.html">Вернуться в DARKNEX</a>
+        </div>
+      </section>
+
+      <aside class="play-sidebar">
+        <article class="play-tip-card">
+          <h3>Управление</h3>
+          <p>Используй стрелки на клавиатуре или кнопки ниже, чтобы двигаться и ударять мяч.</p>
+        </article>
+
+        <article class="play-tip-card">
+          <h3>Цель</h3>
+          <p>Забей 3 гола быстрее, чем бот. Не дай мячу уйти через твою защиту!</p>
+        </article>
+
+        <article class="play-tip-card touch-controls">
+          <button class="touch-btn" data-control="up" type="button">Вверх</button>
+          <button class="touch-btn" data-control="down" type="button">Вниз</button>
+          <button class="touch-btn" data-control="left" type="button">Влево</button>
+          <button class="touch-btn" data-control="right" type="button">Вправо</button>
+          <button class="touch-btn touch-btn-accent" data-control="shoot" type="button">Удар</button>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+  <script src="play.js"></script>
+</body>
+</html>

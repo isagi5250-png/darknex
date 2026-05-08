@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DARKNEX | Brawl Stars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-logo" aria-label="DARKNEX logo">
+      <div class="preloader-mark">
+        <img class="preloader-gear-image" src="./шестерня.jpg" alt="Шестерёнка загрузки">
+      </div>
+      <div class="preloader-word">
+        <span class="preloader-word-main">DARKNEX</span>
+        <span class="preloader-word-sub">BRAWL STARS FAN SITE</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="logo-wrap">
+          <span class="logo-mark" aria-hidden="true">
+            <span class="logo-gear">
+              <span class="logo-gear-letter">D</span>
+            </span>
+          </span>
+          <span class="logo-text">DARKNEX</span>
+        </div>
+
+        <div class="topbar-controls">
+          <button class="gift-btn" id="giftBtn" type="button">Бесплатные подарки</button>
+          <div class="translate-wrap">
+            <span class="translate-label">Язык сайта</span>
+            <div id="google_translate_element"></div>
+          </div>
+        </div>
+
+        <div class="nav-actions">
+          <a class="nav-btn" href="play.html">Играть</a>
+          <a class="nav-btn" href="#fighters">Выбрать бойца</a>
+          <a class="nav-btn" href="#register">Регистрация</a>
+          <a class="nav-btn" href="#admin">Admin</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">BRAWL STARS FAN SITE</p>
+          <h1>Добро пожаловать в <span>DARKNEX</span></h1>
+          <p class="hero-text">
+            Мир ярких бойцов, жёстких каток и мощных ульт. Выбирай любимого персонажа,
+            изучай режимы и заходи в битву вместе с атмосферой Brawl Stars.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="play.html">Играть сейчас</a>
+            <a class="secondary-btn" href="#register">Регистрация</a>
+            <a class="secondary-btn" href="#modes">Режимы игры</a>
+            <button class="secondary-btn" id="surpriseBtn" type="button">Случайный боец</button>
+            <a class="secondary-btn download-btn" href="https://play.google.com/store/apps/details?id=com.supercell.brawlstars" target="_blank" rel="noopener noreferrer">Скачать Brawl Stars</a>
+            <button class="secondary-btn share-btn" id="shareBtn" type="button">Поделиться ссылкой</button>
+          </div>
+          <p class="gift-message" id="giftMessage" aria-live="polite"></p>
+          <div class="share-panel hidden" id="sharePanel">
+            <div class="share-panel-row">
+              <span class="share-label">Ваша ссылка:</span>
+              <a class="share-link" id="shareUrlAnchor" href="#" target="_blank" rel="noopener noreferrer">darknex-ball</a>
+            </div>
+            <div class="share-panel-row">
+              <input class="share-input" id="shareLinkInput" readonly aria-label="Ссылка для сайта">
+              <button class="secondary-btn copy-btn" id="copyLinkBtn" type="button">Скопировать ссылку</button>
+            </div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-card">
+              <strong>3</strong>
+              <span>Легенды арены</span>
+            </div>
+            <div class="stat-card">
+              <strong>4</strong>
+              <span>Топ режима</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span>Brawl vibe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="glow-ring"></div>
+          <div class="feature-card">
+            <p class="feature-label">Сегодняшний пик</p>
+            <h2 id="featuredName">Леон</h2>
+            <p id="featuredDesc">Скрытный убийца, который исчезает и наносит молниеносный урон.</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="fighters">
+        <div class="section-head">
+          <p class="section-tag">Топ бойцы</p>
+          <h2>Выбери стиль игры</h2>
+        </div>
+        <div class="fighters-grid" id="fightersGrid"></div>
+      </section>
+
+      <section class="section modes-section" id="modes">
+        <div class="section-head">
+          <p class="section-tag">Режимы</p>
+          <h2>Играй так, как тебе нравится</h2>
+        </div>
+        <div class="modes-grid">
+          <article class="mode-card">
+            <span>01</span>
+            <h3>Gem Grab</h3>
+            <p>Контролируй центр карты, собирай кристаллы и не теряй темп команды.</p>
+          </article>
+          <article class="mode-card">
+            <span>02</span>
+            <h3>Showdown</h3>
+            <p>Соло или дуо выживание, где решают позиция, лут и точный момент для атаки.</p>
+          </article>
+          <article class="mode-card">
+            <span>03</span>
+            <h3>Brawl Ball</h3>
+            <a class="secondary-btn mode-link-btn" href="play.html">Играть</a>
+            <p>Дави соперника, забивай голы и ломай оборону агрессивными врывами.</p>
+          </article>
+          <article class="mode-card">
+            <span>04</span>
+            <h3>Knockout</h3>
+            <p>Один раунд, одна жизнь, максимум концентрации и чистый скилл.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section register-section" id="register">
+        <div class="section-head">
+          <p class="section-tag">Регистрация</p>
+          <h2>Создай аккаунт DARKNEX</h2>
+        </div>
+
+        <div class="register-layout">
+          <div class="register-copy">
+            <p>
+              Зарегистрируйся, чтобы собрать свой состав, выбрать любимого бойца и
+              попасть в клуб DARKNEX.
+            </p>
+            <ul class="register-points">
+              <li>Выбор игрового ника</li>
+              <li>Привязка любимого режима</li>
+              <li>Быстрый вход в сообщество</li>
+            </ul>
+          </div>
+
+          <form class="register-form" id="registerForm">
+            <label>
+              Ник в игре
+              <input type="text" id="nickname" name="nickname" placeholder="Например, DarkCrow" required>
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" name="email" placeholder="darknex@email.com" required>
+            </label>
+            <label>
+              Любимый боец
+              <select id="favoriteFighter" name="favoriteFighter" required>
+                <option value="">Выбери бойца</option>
+              </select>
+            </label>
+            <label>
+              Любимый режим
+              <select id="favoriteMode" name="favoriteMode" required>
+                <option value="">Выбери режим</option>
+                <option value="Gem Grab">Gem Grab</option>
+                <option value="Showdown">Showdown</option>
+                <option value="Brawl Ball">Brawl Ball</option>
+                <option value="Knockout">Knockout</option>
+              </select>
+            </label>
+            <button class="primary-btn register-btn" type="submit">Зарегистрироваться</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section admin-section" id="admin">
+        <div class="section-head">
+          <p class="section-tag">Admin Panel</p>
+          <h2>Управление регистрациями</h2>
+        </div>
+
+        <div class="admin-layout">
+          <div class="admin-login-card" id="adminLoginCard">
+            <p class="admin-copy">
+              Введи код администратора, чтобы открыть список игроков, статистику и управление заявками.
+            </p>
+            <form class="admin-login-form" id="adminLoginForm">
+              <label>
+                Gmail
+                <input type="email" id="adminEmail" name="adminEmail" placeholder="darknex159@gmail.com" required>
+              </label>
+              <label>
+                Код доступа
+                <input type="password" id="adminCode" name="adminCode" placeholder="Введите код" required>
+              </label>
+              <button class="primary-btn admin-btn" type="submit">Войти в админку</button>
+              <p class="form-message" id="adminMessage" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="admin-panel hidden" id="adminPanel">
+            <div class="admin-toolbar">
+              <div class="admin-stats">
+                <div class="admin-stat-card">
+                  <strong id="totalRegistrations">0</strong>
+                  <span>Регистраций</span>
+                </div>
+                <div class="admin-stat-card">
+                  <strong id="uniqueFighters">0</strong>
+                  <span>Выбрано бойцов</span>
+                </div>
+                <div class="admin-stat-card">
+                  <strong id="topMode">-</strong>
+                  <span>Топ режим</span>
+                </div>
+              </div>
+              <div class="admin-actions">
+                <button class="secondary-btn" id="clearRegistrationsBtn" type="button">Очистить</button>
+                <button class="secondary-btn" id="adminLogoutBtn" type="button">Выйти</button>
+              </div>
+            </div>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Ник</th>
+                    <th>Email</th>
+                    <th>Боец</th>
+                    <th>Режим</th>
+                    <th>Дата</th>
+                    <th>Действие</th>
+                  </tr>
+                </thead>
+                <tbody id="adminTableBody"></tbody>
+              </table>
+            </div>
+            <p class="form-message" id="adminPanelMessage" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section callout">
+        <div>
+          <p class="section-tag">DARKNEX CLUB</p>
+          <h2>Собирай свою команду и доминируй на арене</h2>
+        </div>
+        <a class="primary-btn" href="#top">Наверх</a>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: "ru",
+          autoDisplay: false
+        },
+        "google_translate_element"
+      );
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
